@@ -1,0 +1,15 @@
+{
+  "name": "gnw-discovery",
+  "version": "0.1.0",
+  "description": "Consent-first device discovery for Windows home and small-office networks",
+  "license": "MIT",
+  "author": "Glenn Hislord Buxton",
+  "repository": { "type": "git", "url": "git+https://github.com/Gryptonium/gnw-discovery.git" },
+  "main": "src/discovery.cjs",
+  "bin": { "gnw-discovery": "bin/gnw-discovery.cjs" },
+  "files": ["bin", "src", "data"],
+  "engines": { "node": ">=20" },
+  "os": ["win32"],
+  "scripts": { "test": "node --test test/discovery.test.cjs" },
+  "keywords": ["network", "discovery", "arp", "windows", "home-network"]
+}
